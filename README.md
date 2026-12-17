@@ -246,7 +246,7 @@ https://retsmedicin.ku.dk/english/
 For questions, suggestions or comments, please contact Floor Claessens (floor.claessens@sund.ku.dk).
 
 ## License and citation
-License can be found at: [xxxxxxxxx]
+License can be found at: https://github.com/fclaessens1/Mitomics/blob/main/LICENSE.md
 
 ## References
 **[1]** Ring JD, Sturk‐Andreaggi K, Alyse Peck M, Marshall C. Bioinformatic removal of NUMT‐associated variants in 
